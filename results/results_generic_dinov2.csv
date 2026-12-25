@@ -1,0 +1,15 @@
+model,setting,shot5,Rank1,EER,shot1,shot2
+ImageNet ResNet-18,11K→11K,89.8,90.8,17.7,,
+ImageNet ResNet-18,THU→THU,78.0,80.8,21.4,,
+ImageNet ResNet-18,→THU (cross),83.3,70.1,18.5,,
+ImageNet ResNet-18,→11K (cross),87.0,86.6,21.8,,
+ImageNet ResNet-18,LUT-touch,,67.7,13.4,80.6,88.6
+ImageNet ResNet-18,LUT-touchless,,90.9,5.6,93.6,97.1
+ImageNet ResNet-18,LUT touch→touchless,,3.1,40.0,,
+DINOv2 ViT-S/14,11K→11K,79.0,87.2,24.9,,
+DINOv2 ViT-S/14,THU→THU,79.1,77.5,25.0,,
+DINOv2 ViT-S/14,→THU (cross),81.9,73.6,23.6,,
+DINOv2 ViT-S/14,→11K (cross),71.4,82.0,30.6,,
+DINOv2 ViT-S/14,LUT-touch,,66.9,15.0,79.9,86.8
+DINOv2 ViT-S/14,LUT-touchless,,86.6,11.3,89.7,94.0
+DINOv2 ViT-S/14,LUT touch→touchless,,3.0,44.8,,

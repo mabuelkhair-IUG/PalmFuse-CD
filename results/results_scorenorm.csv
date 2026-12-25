@@ -1,0 +1,217 @@
+method,seed,setting,variant,norm,EER,Rank1
+Spatial-only,1,11K→THU,none+nocenter,raw,34.6782020510066,53.697746992111206
+Spatial-only,1,11K→THU,none+nocenter,z,28.642005481286965,53.697746992111206
+Spatial-only,1,11K→THU,none+nocenter,s,27.465066438520303,45.98070681095123
+Spatial-only,1,11K→THU,none+target,raw,27.345663926023185,55.62701225280762
+Spatial-only,1,11K→THU,none+target,z,27.18654827778493,55.62701225280762
+Spatial-only,1,11K→THU,none+target,s,26.92448995723954,51.929259300231934
+Spatial-only,1,11K→THU,adabn+nocenter,raw,24.040628111670166,65.91640114784241
+Spatial-only,1,11K→THU,adabn+nocenter,z,24.16055683471464,65.91640114784241
+Spatial-only,1,11K→THU,adabn+nocenter,s,24.16318788745146,65.75562953948975
+Spatial-only,1,11K→THU,adabn+target,raw,24.115450040863013,66.23794436454773
+Spatial-only,1,11K→THU,adabn+target,z,24.169897071930357,66.23794436454773
+Spatial-only,1,11K→THU,adabn+target,s,23.992100949260667,65.59485793113708
+Spatial-only,1,THU→11K,none+nocenter,raw,24.22723375643902,86.44490838050842
+Spatial-only,1,THU→11K,none+nocenter,z,23.353692381513802,86.44490838050842
+Spatial-only,1,THU→11K,none+nocenter,s,23.161617037598678,84.57380533218384
+Spatial-only,1,THU→11K,none+target,raw,22.94203635605253,86.65280938148499
+Spatial-only,1,THU→11K,none+target,z,22.92838533152747,86.65280938148499
+Spatial-only,1,THU→11K,none+target,s,22.78667791746562,83.65904092788696
+Spatial-only,1,THU→11K,adabn+nocenter,raw,18.29046187419077,90.39500951766968
+Spatial-only,1,THU→11K,adabn+nocenter,z,18.136443292159743,90.39500951766968
+Spatial-only,1,THU→11K,adabn+nocenter,s,18.09953233864067,89.72973227500916
+Spatial-only,1,THU→11K,adabn+target,raw,18.199713774944804,90.60291051864624
+Spatial-only,1,THU→11K,adabn+target,z,18.076651265638326,90.60291051864624
+Spatial-only,1,THU→11K,adabn+target,s,18.104165843659388,89.72973227500916
+Spatial + degradation,1,11K→THU,none+nocenter,raw,26.64804511752391,62.70096302032471
+Spatial + degradation,1,11K→THU,none+nocenter,z,26.237758496428366,62.70096302032471
+Spatial + degradation,1,11K→THU,none+nocenter,s,25.342363325044424,66.39871597290039
+Spatial + degradation,1,11K→THU,none+target,raw,25.431261386379266,65.1125431060791
+Spatial + degradation,1,11K→THU,none+target,z,25.744362130018985,65.1125431060791
+Spatial + degradation,1,11K→THU,none+target,s,25.59813864019115,66.55948758125305
+Spatial + degradation,1,11K→THU,adabn+nocenter,raw,26.018539053738603,68.16720366477966
+Spatial + degradation,1,11K→THU,adabn+nocenter,z,26.08706221694794,68.16720366477966
+Spatial + degradation,1,11K→THU,adabn+nocenter,s,26.034851580706896,68.48874688148499
+Spatial + degradation,1,11K→THU,adabn+target,raw,25.965012891129145,68.16720366477966
+Spatial + degradation,1,11K→THU,adabn+target,z,26.104427165010957,68.16720366477966
+Spatial + degradation,1,11K→THU,adabn+target,s,26.059320371159327,68.32797527313232
+Spatial + degradation,1,THU→11K,none+nocenter,raw,19.315873991049205,91.06029272079468
+Spatial + degradation,1,THU→11K,none+nocenter,z,18.890844152764082,91.06029272079468
+Spatial + degradation,1,THU→11K,none+nocenter,s,18.676155707157793,89.52183127403259
+Spatial + degradation,1,THU→11K,none+target,raw,18.886016599554512,91.06029272079468
+Spatial + degradation,1,THU→11K,none+target,z,18.469292770742612,91.06029272079468
+Spatial + degradation,1,THU→11K,none+target,s,18.474628545404414,89.2307698726654
+Spatial + degradation,1,THU→11K,adabn+nocenter,raw,17.687950236299727,92.47401356697083
+Spatial + degradation,1,THU→11K,adabn+nocenter,z,17.597470108364938,92.47401356697083
+Spatial + degradation,1,THU→11K,adabn+nocenter,s,17.481974377328438,91.51766896247864
+Spatial + degradation,1,THU→11K,adabn+target,raw,17.536541513868535,92.3908531665802
+Spatial + degradation,1,THU→11K,adabn+target,z,17.505012536961473,92.3908531665802
+Spatial + degradation,1,THU→11K,adabn+target,s,17.47820946897353,91.47608876228333
+PalmFuse (spatial+amplitude),1,11K→THU,none+nocenter,raw,27.182601698679694,72.50803709030151
+PalmFuse (spatial+amplitude),1,11K→THU,none+nocenter,z,26.027484633043795,72.50803709030151
+PalmFuse (spatial+amplitude),1,11K→THU,none+nocenter,s,25.890996038342195,73.15112352371216
+PalmFuse (spatial+amplitude),1,11K→THU,none+target,raw,25.30909626850849,72.9903519153595
+PalmFuse (spatial+amplitude),1,11K→THU,none+target,z,25.271751080230487,72.9903519153595
+PalmFuse (spatial+amplitude),1,11K→THU,none+target,s,25.33710121957078,73.95498156547546
+PalmFuse (spatial+amplitude),1,11K→THU,adabn+nocenter,raw,26.0238169197971,71.38263583183289
+PalmFuse (spatial+amplitude),1,11K→THU,adabn+nocenter,z,25.755017893603103,71.38263583183289
+PalmFuse (spatial+amplitude),1,11K→THU,adabn+nocenter,s,25.624170301700822,72.02572226524353
+PalmFuse (spatial+amplitude),1,11K→THU,adabn+target,raw,25.83168155971174,71.70417904853821
+PalmFuse (spatial+amplitude),1,11K→THU,adabn+target,z,25.70307036263575,71.70417904853821
+PalmFuse (spatial+amplitude),1,11K→THU,adabn+target,s,25.587088218696497,72.18649387359619
+PalmFuse (spatial+amplitude),1,THU→11K,none+nocenter,raw,18.373855724137687,93.22245121002197
+PalmFuse (spatial+amplitude),1,THU→11K,none+nocenter,z,17.970884564141297,93.22245121002197
+PalmFuse (spatial+amplitude),1,THU→11K,none+nocenter,s,17.609356218392257,93.38877201080322
+PalmFuse (spatial+amplitude),1,THU→11K,none+target,raw,17.60639522397088,93.47193241119385
+PalmFuse (spatial+amplitude),1,THU→11K,none+target,z,17.660435658278665,93.47193241119385
+PalmFuse (spatial+amplitude),1,THU→11K,none+target,s,17.44100282297316,92.9729700088501
+PalmFuse (spatial+amplitude),1,THU→11K,adabn+nocenter,raw,16.72814642090661,94.05405521392822
+PalmFuse (spatial+amplitude),1,THU→11K,adabn+nocenter,z,16.713885530638873,94.05405521392822
+PalmFuse (spatial+amplitude),1,THU→11K,adabn+nocenter,s,16.531012514030902,94.05405521392822
+PalmFuse (spatial+amplitude),1,THU→11K,adabn+target,raw,16.613445363413604,94.17879581451416
+PalmFuse (spatial+amplitude),1,THU→11K,adabn+target,z,16.700456275474778,94.17879581451416
+PalmFuse (spatial+amplitude),1,THU→11K,adabn+target,s,16.57104154860204,93.92931461334229
+Spatial-only,2,11K→THU,none+nocenter,raw,33.78267532698582,55.62701225280762
+Spatial-only,2,11K→THU,none+nocenter,z,30.03171788753818,55.62701225280762
+Spatial-only,2,11K→THU,none+nocenter,s,28.061289685184832,48.39228391647339
+Spatial-only,2,11K→THU,none+target,raw,27.300030921624195,56.752413511276245
+Spatial-only,2,11K→THU,none+target,z,27.930968303829907,56.752413511276245
+Spatial-only,2,11K→THU,none+target,s,27.555937789407757,54.34083342552185
+Spatial-only,2,11K→THU,adabn+nocenter,raw,24.335064141463302,66.07717275619507
+Spatial-only,2,11K→THU,adabn+nocenter,z,24.027867505896584,66.07717275619507
+Spatial-only,2,11K→THU,adabn+nocenter,s,24.114397619768287,68.006432056427
+Spatial-only,2,11K→THU,adabn+target,raw,24.239851553560094,66.07717275619507
+Spatial-only,2,11K→THU,adabn+target,z,24.296403426816887,66.07717275619507
+Spatial-only,2,11K→THU,adabn+target,s,24.04589021714381,67.68488883972168
+Spatial-only,2,THU→11K,none+nocenter,raw,24.300103903302983,84.7817063331604
+Spatial-only,2,THU→11K,none+nocenter,z,23.811018149079352,84.7817063331604
+Spatial-only,2,THU→11K,none+nocenter,s,23.408509008584993,81.66320323944092
+Spatial-only,2,THU→11K,none+target,raw,23.632750916319985,85.3638231754303
+Spatial-only,2,THU→11K,none+target,z,23.386551974586705,85.3638231754303
+Spatial-only,2,THU→11K,none+target,s,23.330413971739713,79.95842099189758
+Spatial-only,2,THU→11K,adabn+nocenter,raw,19.70463046272805,89.18918967247009
+Spatial-only,2,THU→11K,adabn+nocenter,z,19.54820013889644,89.18918967247009
+Spatial-only,2,THU→11K,adabn+nocenter,s,19.51783545113448,89.10602927207947
+Spatial-only,2,THU→11K,adabn+target,raw,19.595145054826318,89.27235007286072
+Spatial-only,2,THU→11K,adabn+target,z,19.50452632104092,89.27235007286072
+Spatial-only,2,THU→11K,adabn+target,s,19.517382672022492,88.73180747032166
+Spatial + degradation,2,11K→THU,none+nocenter,raw,26.52851105238996,63.18327784538269
+Spatial + degradation,2,11K→THU,none+nocenter,z,25.668093121820878,63.18327784538269
+Spatial + degradation,2,11K→THU,none+nocenter,s,24.819646481204337,66.39871597290039
+Spatial + degradation,2,11K→THU,none+target,raw,24.621343907772303,64.46945071220398
+Spatial + degradation,2,11K→THU,none+target,z,24.709189548012414,64.46945071220398
+Spatial + degradation,2,11K→THU,none+target,s,24.7930886091473,65.27331471443176
+Spatial + degradation,2,11K→THU,adabn+nocenter,raw,25.453083363510032,66.55948758125305
+Spatial + degradation,2,11K→THU,adabn+nocenter,z,25.298835162834887,66.55948758125305
+Spatial + degradation,2,11K→THU,adabn+nocenter,s,25.382471118696092,66.88103079795837
+Spatial + degradation,2,11K→THU,adabn+target,raw,25.470185206299366,66.55948758125305
+Spatial + degradation,2,11K→THU,adabn+target,z,25.41836922796884,66.55948758125305
+Spatial + degradation,2,11K→THU,adabn+target,s,25.425209965084576,66.88103079795837
+Spatial + degradation,2,THU→11K,none+nocenter,raw,19.091844612285144,90.31184911727905
+Spatial + degradation,2,THU→11K,none+nocenter,z,19.013962104410798,90.31184911727905
+Spatial + degradation,2,THU→11K,none+nocenter,s,18.584252559156756,89.85446691513062
+Spatial + degradation,2,THU→11K,none+target,raw,18.473565900549747,90.27026891708374
+Spatial + degradation,2,THU→11K,none+target,z,18.634685171740326,90.27026891708374
+Spatial + degradation,2,THU→11K,none+target,s,18.423687711368615,89.64657187461853
+Spatial + degradation,2,THU→11K,adabn+nocenter,raw,17.889560561563467,91.7255699634552
+Spatial + degradation,2,THU→11K,adabn+nocenter,z,17.752218681209165,91.7255699634552
+Spatial + degradation,2,THU→11K,adabn+nocenter,s,17.678747908992566,91.97505116462708
+Spatial + degradation,2,THU→11K,adabn+target,raw,17.678618543532,91.76715016365051
+Spatial + degradation,2,THU→11K,adabn+target,z,17.724371449146645,91.76715016365051
+Spatial + degradation,2,THU→11K,adabn+target,s,17.610169372715827,91.85031056404114
+PalmFuse (spatial+amplitude),2,11K→THU,none+nocenter,raw,25.917422357762394,72.18649387359619
+PalmFuse (spatial+amplitude),2,11K→THU,none+nocenter,z,25.41902699115305,72.18649387359619
+PalmFuse (spatial+amplitude),2,11K→THU,none+nocenter,s,25.097112220844984,73.31189513206482
+PalmFuse (spatial+amplitude),2,11K→THU,none+target,raw,24.449730759034143,73.47266674041748
+PalmFuse (spatial+amplitude),2,11K→THU,none+target,z,24.334143273005417,73.47266674041748
+PalmFuse (spatial+amplitude),2,11K→THU,none+target,s,24.166082045461966,73.31189513206482
+PalmFuse (spatial+amplitude),2,11K→THU,adabn+nocenter,raw,24.29311461089586,72.66880869865417
+PalmFuse (spatial+amplitude),2,11K→THU,adabn+nocenter,z,24.20987331294518,72.66880869865417
+PalmFuse (spatial+amplitude),2,11K→THU,adabn+nocenter,s,24.16752912446722,73.15112352371216
+PalmFuse (spatial+amplitude),2,11K→THU,adabn+target,raw,24.32322440414761,72.02572226524353
+PalmFuse (spatial+amplitude),2,11K→THU,adabn+target,z,24.092049432090164,72.02572226524353
+PalmFuse (spatial+amplitude),2,11K→THU,adabn+target,s,24.04733729614906,72.82958030700684
+PalmFuse (spatial+amplitude),2,THU→11K,none+nocenter,raw,18.17265197603573,93.05613040924072
+PalmFuse (spatial+amplitude),2,THU→11K,none+nocenter,z,17.67521401038867,93.05613040924072
+PalmFuse (spatial+amplitude),2,THU→11K,none+nocenter,s,16.965420247033947,92.47401356697083
+PalmFuse (spatial+amplitude),2,THU→11K,none+target,raw,17.495958055894967,93.13929080963135
+PalmFuse (spatial+amplitude),2,THU→11K,none+target,z,17.382347364426742,93.13929080963135
+PalmFuse (spatial+amplitude),2,THU→11K,none+target,s,16.929285486278285,92.09979176521301
+PalmFuse (spatial+amplitude),2,THU→11K,adabn+nocenter,raw,16.705829011696746,94.13721561431885
+PalmFuse (spatial+amplitude),2,THU→11K,adabn+nocenter,z,16.31613002023376,94.13721561431885
+PalmFuse (spatial+amplitude),2,THU→11K,adabn+nocenter,s,16.037117687377783,93.80457401275635
+PalmFuse (spatial+amplitude),2,THU→11K,adabn+target,raw,16.270016739407534,94.22037601470947
+PalmFuse (spatial+amplitude),2,THU→11K,adabn+target,z,16.183467846848384,94.22037601470947
+PalmFuse (spatial+amplitude),2,THU→11K,adabn+target,s,15.839974540112035,93.76299381256104
+Spatial-only,3,11K→THU,none+nocenter,raw,35.97480671154406,52.8938889503479
+Spatial-only,3,11K→THU,none+nocenter,z,30.686597849648965,52.8938889503479
+Spatial-only,3,11K→THU,none+nocenter,s,29.02310317758865,42.92604625225067
+Spatial-only,3,11K→THU,none+target,raw,29.021261440672873,53.05466055870056
+Spatial-only,3,11K→THU,none+target,z,29.223773698483825,53.05466055870056
+Spatial-only,3,11K→THU,none+target,s,28.733271490084945,49.51768517494202
+Spatial-only,3,11K→THU,adabn+nocenter,raw,24.28995734761168,65.1125431060791
+Spatial-only,3,11K→THU,adabn+nocenter,z,24.218803131665524,65.1125431060791
+Spatial-only,3,11K→THU,adabn+nocenter,s,24.291141321343247,66.39871597290039
+Spatial-only,3,11K→THU,adabn+target,raw,24.249323343412648,64.95176553726196
+Spatial-only,3,11K→THU,adabn+target,z,24.243008816844274,64.95176553726196
+Spatial-only,3,11K→THU,adabn+target,s,24.284432136864353,66.72025918960571
+Spatial-only,3,THU→11K,none+nocenter,raw,22.850743073794177,86.77754402160645
+Spatial-only,3,THU→11K,none+nocenter,z,22.06424033210026,86.77754402160645
+Spatial-only,3,THU→11K,none+nocenter,s,21.753246243225227,85.61330437660217
+Spatial-only,3,THU→11K,none+target,raw,21.465244112033023,86.61122918128967
+Spatial-only,3,THU→11K,none+target,z,21.50687173408118,86.61122918128967
+Spatial-only,3,THU→11K,none+target,s,21.30941441355405,85.07276773452759
+Spatial-only,3,THU→11K,adabn+nocenter,raw,19.100483275799828,89.77131247520447
+Spatial-only,3,THU→11K,adabn+nocenter,z,18.96813527567583,89.77131247520447
+Spatial-only,3,THU→11K,adabn+nocenter,s,18.927191442490678,88.64864706993103
+Spatial-only,3,THU→11K,adabn+target,raw,19.02779793673668,89.93762731552124
+Spatial-only,3,THU→11K,adabn+target,z,18.922576418252042,89.93762731552124
+Spatial-only,3,THU→11K,adabn+target,s,18.867750550790806,88.52390646934509
+Spatial + degradation,3,11K→THU,none+nocenter,raw,27.22165707123664,63.02250623703003
+Spatial + degradation,3,11K→THU,none+nocenter,z,25.96384467798243,63.02250623703003
+Spatial + degradation,3,11K→THU,none+nocenter,s,25.39049582954339,65.91640114784241
+Spatial + degradation,3,11K→THU,none+target,raw,25.47005365366253,65.43408632278442
+Spatial + degradation,3,11K→THU,none+target,z,25.59498137690696,65.43408632278442
+Spatial + degradation,3,11K→THU,none+target,s,25.388522539990777,66.07717275619507
+Spatial + degradation,3,11K→THU,adabn+nocenter,raw,24.3292758254423,67.2025740146637
+Spatial + degradation,3,11K→THU,adabn+nocenter,z,24.203032575829447,67.2025740146637
+Spatial + degradation,3,11K→THU,adabn+nocenter,s,23.989469896523847,66.72025918960571
+Spatial + degradation,3,11K→THU,adabn+target,raw,24.23840447455484,66.55948758125305
+Spatial + degradation,3,11K→THU,adabn+target,z,24.328091851710727,66.55948758125305
+Spatial + degradation,3,11K→THU,adabn+target,s,24.121485701572848,66.72025918960571
+Spatial + degradation,3,THU→11K,none+nocenter,raw,18.474452977993643,91.85031056404114
+Spatial + degradation,3,THU→11K,none+nocenter,z,17.738835627995282,91.85031056404114
+Spatial + degradation,3,THU→11K,none+nocenter,s,17.230652189904298,90.64449071884155
+Spatial + degradation,3,THU→11K,none+target,raw,17.63713876772449,92.18295216560364
+Spatial + degradation,3,THU→11K,none+target,z,17.235128608292328,92.18295216560364
+Spatial + degradation,3,THU→11K,none+target,s,17.043154908667645,90.27026891708374
+Spatial + degradation,3,THU→11K,adabn+nocenter,raw,16.67294169745372,92.88981556892395
+Spatial + degradation,3,THU→11K,adabn+nocenter,z,16.399015648728447,92.88981556892395
+Spatial + degradation,3,THU→11K,adabn+nocenter,s,16.22002766554591,91.97505116462708
+Spatial + degradation,3,THU→11K,adabn+target,raw,16.68753524176292,92.88981556892395
+Spatial + degradation,3,THU→11K,adabn+target,z,16.380019609151542,92.88981556892395
+Spatial + degradation,3,THU→11K,adabn+target,s,16.154918345142782,91.93347096443176
+PalmFuse (spatial+amplitude),3,11K→THU,none+nocenter,raw,26.408976987256004,70.9003210067749
+PalmFuse (spatial+amplitude),3,11K→THU,none+nocenter,z,25.949900098477276,70.9003210067749
+PalmFuse (spatial+amplitude),3,11K→THU,none+nocenter,s,25.828918954338075,72.18649387359619
+PalmFuse (spatial+amplitude),3,11K→THU,none+target,raw,25.94911078265623,71.70417904853821
+PalmFuse (spatial+amplitude),3,11K→THU,none+target,z,25.75672807788204,71.70417904853821
+PalmFuse (spatial+amplitude),3,11K→THU,none+target,s,25.803018845465242,71.54340744018555
+PalmFuse (spatial+amplitude),3,11K→THU,adabn+nocenter,raw,24.75901647620547,73.31189513206482
+PalmFuse (spatial+amplitude),3,11K→THU,adabn+nocenter,z,24.92604104323904,73.31189513206482
+PalmFuse (spatial+amplitude),3,11K→THU,adabn+nocenter,s,24.743509025643075,72.66880869865417
+PalmFuse (spatial+amplitude),3,11K→THU,adabn+target,raw,24.80872761234653,72.82958030700684
+PalmFuse (spatial+amplitude),3,11K→THU,adabn+target,z,24.659741517145033,72.82958030700684
+PalmFuse (spatial+amplitude),3,11K→THU,adabn+target,s,24.684457652286294,72.66880869865417
+PalmFuse (spatial+amplitude),3,THU→11K,none+nocenter,raw,18.227514805057123,92.80665516853333
+PalmFuse (spatial+amplitude),3,THU→11K,none+nocenter,z,17.41345128339194,92.80665516853333
+PalmFuse (spatial+amplitude),3,THU→11K,none+nocenter,s,16.878584902383547,92.64033436775208
+PalmFuse (spatial+amplitude),3,THU→11K,none+target,raw,17.038918740420673,93.01455020904541
+PalmFuse (spatial+amplitude),3,THU→11K,none+target,z,16.851957401806374,93.01455020904541
+PalmFuse (spatial+amplitude),3,THU→11K,none+target,s,16.36094040606427,92.3908531665802
+PalmFuse (spatial+amplitude),3,THU→11K,adabn+nocenter,raw,16.67810190470475,93.80457401275635
+PalmFuse (spatial+amplitude),3,THU→11K,adabn+nocenter,z,16.45785591507568,93.80457401275635
+PalmFuse (spatial+amplitude),3,THU→11K,adabn+nocenter,s,16.16980758193328,93.43035221099854
+PalmFuse (spatial+amplitude),3,THU→11K,adabn+target,raw,16.434965601683302,94.01247501373291
+PalmFuse (spatial+amplitude),3,THU→11K,adabn+target,z,16.397454022811598,94.01247501373291
+PalmFuse (spatial+amplitude),3,THU→11K,adabn+target,s,16.11485234901148,93.43035221099854

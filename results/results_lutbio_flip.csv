@@ -1,0 +1,13 @@
+method,kind,Rank1,EER
+ImageNet,none,3.1,40.0
+Ours seed1 11K,none,5.2,41.1
+Ours seed1 THU,none,6.0,39.4
+ImageNet,hflip,1.4,40.5
+Ours seed1 11K,hflip,1.2,43.6
+Ours seed1 THU,hflip,1.2,41.7
+ImageNet,vflip,1.2,41.8
+Ours seed1 11K,vflip,1.7,43.2
+Ours seed1 THU,vflip,0.8,44.6
+ImageNet,rot180,1.3,40.9
+Ours seed1 11K,rot180,0.4,45.4
+Ours seed1 THU,rot180,1.2,43.0

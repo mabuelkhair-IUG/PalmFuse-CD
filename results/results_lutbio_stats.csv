@@ -1,0 +1,81 @@
+A,B,setting,metric,diff,p
+Ours (final),CCNet,11K→LUT-touch,shot1,11.48,0.0
+Ours (final),CCNet,11K→LUT-touch,shot2,9.63,0.0
+Ours (final),CCNet,11K→LUT-touch,Rank1,12.02,0.0
+Ours (final),CCNet,11K→LUT-touch,EER,-8.69,0.0001
+Ours (final),CCNet,11K→LUT-touchless,shot1,4.15,0.0
+Ours (final),CCNet,11K→LUT-touchless,shot2,3.25,0.0001
+Ours (final),CCNet,11K→LUT-touchless,Rank1,4.67,0.0
+Ours (final),CCNet,11K→LUT-touchless,EER,-3.43,0.0006
+Ours (final),CCNet,THU→LUT-touch,shot1,15.1,0.0001
+Ours (final),CCNet,THU→LUT-touch,shot2,12.28,0.0001
+Ours (final),CCNet,THU→LUT-touch,Rank1,16.03,0.0002
+Ours (final),CCNet,THU→LUT-touch,EER,-8.5,0.0
+Ours (final),CCNet,THU→LUT-touchless,shot1,5.53,0.0
+Ours (final),CCNet,THU→LUT-touchless,shot2,3.56,0.0
+Ours (final),CCNet,THU→LUT-touchless,Rank1,6.93,0.0001
+Ours (final),CCNet,THU→LUT-touchless,EER,-3.78,0.0003
+Ours (final),CompNet,11K→LUT-touch,shot1,12.26,0.0
+Ours (final),CompNet,11K→LUT-touch,shot2,9.26,0.0
+Ours (final),CompNet,11K→LUT-touch,Rank1,12.53,0.0
+Ours (final),CompNet,11K→LUT-touch,EER,-9.64,0.0
+Ours (final),CompNet,11K→LUT-touchless,shot1,4.49,0.0
+Ours (final),CompNet,11K→LUT-touchless,shot2,3.23,0.0
+Ours (final),CompNet,11K→LUT-touchless,Rank1,4.47,0.0
+Ours (final),CompNet,11K→LUT-touchless,EER,-4.31,0.0
+Ours (final),CompNet,THU→LUT-touch,shot1,14.63,0.0
+Ours (final),CompNet,THU→LUT-touch,shot2,11.43,0.0
+Ours (final),CompNet,THU→LUT-touch,Rank1,14.63,0.0001
+Ours (final),CompNet,THU→LUT-touch,EER,-10.06,0.0001
+Ours (final),CompNet,THU→LUT-touchless,shot1,5.66,0.0
+Ours (final),CompNet,THU→LUT-touchless,shot2,3.77,0.0
+Ours (final),CompNet,THU→LUT-touchless,Rank1,6.07,0.0001
+Ours (final),CompNet,THU→LUT-touchless,EER,-4.38,0.0
+Ours (final),Spatial + generic,11K→LUT-touch,shot1,2.71,0.0004
+Ours (final),Spatial + generic,11K→LUT-touch,shot2,1.92,0.0032
+Ours (final),Spatial + generic,11K→LUT-touch,Rank1,4.12,0.0001
+Ours (final),Spatial + generic,11K→LUT-touch,EER,-1.75,0.0041
+Ours (final),Spatial + generic,11K→LUT-touchless,shot1,1.1,0.0041
+Ours (final),Spatial + generic,11K→LUT-touchless,shot2,1.07,0.0019
+Ours (final),Spatial + generic,11K→LUT-touchless,Rank1,1.52,0.0092
+Ours (final),Spatial + generic,11K→LUT-touchless,EER,-0.88,0.0128
+Ours (final),Spatial + generic,THU→LUT-touch,shot1,5.65,0.0015
+Ours (final),Spatial + generic,THU→LUT-touch,shot2,4.31,0.0021
+Ours (final),Spatial + generic,THU→LUT-touch,Rank1,6.96,0.0024
+Ours (final),Spatial + generic,THU→LUT-touch,EER,-2.76,0.0047
+Ours (final),Spatial + generic,THU→LUT-touchless,shot1,1.63,0.0002
+Ours (final),Spatial + generic,THU→LUT-touchless,shot2,1.8,0.0
+Ours (final),Spatial + generic,THU→LUT-touchless,Rank1,1.87,0.0117
+Ours (final),Spatial + generic,THU→LUT-touchless,EER,-1.21,0.0001
+PalmFuse S+A (scratch),Spatial-only,11K→LUT-touch,shot1,3.16,0.0012
+PalmFuse S+A (scratch),Spatial-only,11K→LUT-touch,shot2,2.27,0.0016
+PalmFuse S+A (scratch),Spatial-only,11K→LUT-touch,Rank1,4.9,0.0006
+PalmFuse S+A (scratch),Spatial-only,11K→LUT-touch,EER,-1.4,0.0006
+PalmFuse S+A (scratch),Spatial-only,11K→LUT-touchless,shot1,0.9,0.0036
+PalmFuse S+A (scratch),Spatial-only,11K→LUT-touchless,shot2,0.73,0.0031
+PalmFuse S+A (scratch),Spatial-only,11K→LUT-touchless,Rank1,1.32,0.0008
+PalmFuse S+A (scratch),Spatial-only,11K→LUT-touchless,EER,-0.8,0.0069
+PalmFuse S+A (scratch),Spatial-only,THU→LUT-touch,shot1,6.07,0.0002
+PalmFuse S+A (scratch),Spatial-only,THU→LUT-touch,shot2,5.48,0.0002
+PalmFuse S+A (scratch),Spatial-only,THU→LUT-touch,Rank1,8.6,0.0001
+PalmFuse S+A (scratch),Spatial-only,THU→LUT-touch,EER,-2.18,0.0071
+PalmFuse S+A (scratch),Spatial-only,THU→LUT-touchless,shot1,1.48,0.0
+PalmFuse S+A (scratch),Spatial-only,THU→LUT-touchless,shot2,1.84,0.0
+PalmFuse S+A (scratch),Spatial-only,THU→LUT-touchless,Rank1,2.26,0.0072
+PalmFuse S+A (scratch),Spatial-only,THU→LUT-touchless,EER,-0.99,0.0051
+Ours (final),ImageNet (frozen),11K→LUT-touch,shot1,5.44,0.0
+Ours (final),ImageNet (frozen),11K→LUT-touch,shot2,3.06,0.0001
+Ours (final),ImageNet (frozen),11K→LUT-touch,Rank1,11.48,0.0
+Ours (final),ImageNet (frozen),11K→LUT-touch,EER,-3.22,0.0006
+Ours (final),ImageNet (frozen),11K→LUT-touchless,shot1,0.85,0.001
+Ours (final),ImageNet (frozen),11K→LUT-touchless,shot2,0.1,0.197
+Ours (final),ImageNet (frozen),11K→LUT-touchless,Rank1,2.26,0.0002
+Ours (final),ImageNet (frozen),11K→LUT-touchless,EER,-0.63,0.0225
+Ours (final),ImageNet (frozen),THU→LUT-touch,shot1,5.29,0.0011
+Ours (final),ImageNet (frozen),THU→LUT-touch,shot2,3.15,0.0033
+Ours (final),ImageNet (frozen),THU→LUT-touch,Rank1,11.05,0.0002
+Ours (final),ImageNet (frozen),THU→LUT-touch,EER,-2.99,0.0004
+Ours (final),ImageNet (frozen),THU→LUT-touchless,shot1,0.79,0.0029
+Ours (final),ImageNet (frozen),THU→LUT-touchless,shot2,-0.21,0.0662
+Ours (final),ImageNet (frozen),THU→LUT-touchless,Rank1,1.6,0.0121
+Ours (final),ImageNet (frozen),THU→LUT-touchless,EER,-0.49,0.0226

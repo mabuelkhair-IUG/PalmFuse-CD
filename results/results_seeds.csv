@@ -1,0 +1,373 @@
+method,seed,setting,shot,acc
+Spatial-only,1,11K→11K,1,87.44499981999397
+Spatial-only,1,11K→11K,3,95.48499923944472
+Spatial-only,1,11K→11K,5,96.9449993789196
+Spatial-only,1,11K→THU,1,44.70500013530254
+Spatial-only,1,11K→THU,3,55.36000006496906
+Spatial-only,1,11K→THU,5,58.20500018000602
+Spatial-only,1,THU→11K,1,59.05499999821187
+Spatial-only,1,THU→11K,3,69.75000001192093
+Spatial-only,1,THU→11K,5,73.17000004649162
+Spatial-only,1,THU→THU,1,55.60500020533801
+Spatial-only,1,THU→THU,3,70.37499994933604
+Spatial-only,1,THU→THU,5,74.10000001490116
+Spatial + degradation,1,11K→11K,1,86.4849998831749
+Spatial + degradation,1,11K→11K,3,95.43999918699264
+Spatial + degradation,1,11K→11K,5,97.1599993765354
+Spatial + degradation,1,11K→THU,1,51.34000013768672
+Spatial + degradation,1,11K→THU,3,64.92000005841255
+Spatial + degradation,1,11K→THU,5,69.07999992370605
+Spatial + degradation,1,THU→11K,1,65.75999987125397
+Spatial + degradation,1,THU→11K,3,78.55000023245812
+Spatial + degradation,1,THU→11K,5,82.50000012516976
+Spatial + degradation,1,THU→THU,1,57.0600000962615
+Spatial + degradation,1,THU→THU,3,72.49000003337859
+Spatial + degradation,1,THU→THU,5,75.49000008702278
+PalmFuse (spatial+amplitude),1,11K→11K,1,88.4299996316433
+PalmFuse (spatial+amplitude),1,11K→11K,3,95.83499923348428
+PalmFuse (spatial+amplitude),1,11K→11K,5,97.22499940991402
+PalmFuse (spatial+amplitude),1,11K→THU,1,54.87500011026859
+PalmFuse (spatial+amplitude),1,11K→THU,3,70.29499993324279
+PalmFuse (spatial+amplitude),1,11K→THU,5,74.91999998688698
+PalmFuse (spatial+amplitude),1,THU→11K,1,68.71999998688698
+PalmFuse (spatial+amplitude),1,THU→11K,3,82.33500003218651
+PalmFuse (spatial+amplitude),1,THU→11K,5,86.36999993324281
+PalmFuse (spatial+amplitude),1,THU→THU,1,57.1050002336502
+PalmFuse (spatial+amplitude),1,THU→THU,3,75.7549999833107
+PalmFuse (spatial+amplitude),1,THU→THU,5,80.61000018119812
+PalmFuse (spatial+amplitude+phase),1,11K→11K,1,90.2699994981289
+PalmFuse (spatial+amplitude+phase),1,11K→11K,3,96.68499935865404
+PalmFuse (spatial+amplitude+phase),1,11K→11K,5,97.76999948024748
+PalmFuse (spatial+amplitude+phase),1,11K→THU,1,55.0650001898408
+PalmFuse (spatial+amplitude+phase),1,11K→THU,3,70.61000001132489
+PalmFuse (spatial+amplitude+phase),1,11K→THU,5,74.90000005662442
+PalmFuse (spatial+amplitude+phase),1,THU→11K,1,66.92999990284443
+PalmFuse (spatial+amplitude+phase),1,THU→11K,3,80.25500018000604
+PalmFuse (spatial+amplitude+phase),1,THU→11K,5,84.42000007629395
+PalmFuse (spatial+amplitude+phase),1,THU→THU,1,57.45500014424324
+PalmFuse (spatial+amplitude+phase),1,THU→THU,3,74.30999995470047
+PalmFuse (spatial+amplitude+phase),1,THU→THU,5,78.22500007748604
+Ensemble (spatial+spatial),1,11K→11K,1,87.78999978899957
+Ensemble (spatial+spatial),1,11K→11K,3,95.57499918937684
+Ensemble (spatial+spatial),1,11K→11K,5,96.96999937295914
+Ensemble (spatial+spatial),1,11K→THU,1,52.430000172555445
+Ensemble (spatial+spatial),1,11K→THU,3,65.55999993383884
+Ensemble (spatial+spatial),1,11K→THU,5,69.70999989807606
+Ensemble (spatial+spatial),1,THU→11K,1,66.69499996304512
+Ensemble (spatial+spatial),1,THU→11K,3,79.51500007510185
+Ensemble (spatial+spatial),1,THU→11K,5,83.45000002384185
+Ensemble (spatial+spatial),1,THU→THU,1,56.13500012159347
+Ensemble (spatial+spatial),1,THU→THU,3,72.58000000119209
+Ensemble (spatial+spatial),1,THU→THU,5,76.49500014185907
+Spatial + FACT-style amp-mix,1,11K→11K,1,87.48999981284142
+Spatial + FACT-style amp-mix,1,11K→11K,3,95.029999178648
+Spatial + FACT-style amp-mix,1,11K→11K,5,97.02999936938286
+Spatial + FACT-style amp-mix,1,11K→THU,1,46.605000087618826
+Spatial + FACT-style amp-mix,1,11K→THU,3,58.46500005424022
+Spatial + FACT-style amp-mix,1,11K→THU,5,62.165000048279765
+Spatial + FACT-style amp-mix,1,THU→11K,1,60.91000001430511
+Spatial + FACT-style amp-mix,1,THU→11K,3,72.00000001490116
+Spatial + FACT-style amp-mix,1,THU→11K,5,75.73500007688999
+Spatial + FACT-style amp-mix,1,THU→THU,1,57.62000010609627
+Spatial + FACT-style amp-mix,1,THU→THU,3,71.67999995350837
+Spatial + FACT-style amp-mix,1,THU→THU,5,75.58000007271767
+PalmFuse (spatial+learnable Gabor),1,11K→11K,1,89.37999955415725
+PalmFuse (spatial+learnable Gabor),1,11K→11K,3,96.19499930143355
+PalmFuse (spatial+learnable Gabor),1,11K→11K,5,97.28999942541122
+PalmFuse (spatial+learnable Gabor),1,11K→THU,1,54.550000195205214
+PalmFuse (spatial+learnable Gabor),1,11K→THU,3,69.78999996483326
+PalmFuse (spatial+learnable Gabor),1,11K→THU,5,74.28500004708766
+PalmFuse (spatial+learnable Gabor),1,THU→11K,1,68.51499991416932
+PalmFuse (spatial+learnable Gabor),1,THU→11K,3,81.39000014662743
+PalmFuse (spatial+learnable Gabor),1,THU→11K,5,85.66499998569489
+PalmFuse (spatial+learnable Gabor),1,THU→THU,1,58.615000191330914
+PalmFuse (spatial+learnable Gabor),1,THU→THU,3,75.59500005841255
+PalmFuse (spatial+learnable Gabor),1,THU→THU,5,79.71500015854835
+Spatial-only,2,11K→11K,1,85.83999989628792
+Spatial-only,2,11K→11K,3,95.41499927043915
+Spatial-only,2,11K→11K,5,96.62499933838843
+Spatial-only,2,11K→THU,1,45.04500009417534
+Spatial-only,2,11K→THU,3,54.320000080764295
+Spatial-only,2,11K→THU,5,57.48000017404557
+Spatial-only,2,THU→11K,1,58.07000012099744
+Spatial-only,2,THU→11K,3,67.83999987840652
+Spatial-only,2,THU→11K,5,70.66999996304511
+Spatial-only,2,THU→THU,1,56.28000020682812
+Spatial-only,2,THU→THU,3,72.27500004470349
+Spatial-only,2,THU→THU,5,75.88000017404556
+Spatial + degradation,2,11K→11K,1,86.05000000000001
+Spatial + degradation,2,11K→11K,3,94.61499916911124
+Spatial + degradation,2,11K→11K,5,96.18499926924706
+Spatial + degradation,2,11K→THU,1,51.3750001296401
+Spatial + degradation,2,11K→THU,3,64.63000001609326
+Spatial + degradation,2,11K→THU,5,68.32500000596046
+Spatial + degradation,2,THU→11K,1,65.88499995619058
+Spatial + degradation,2,THU→11K,3,78.28500015735627
+Spatial + degradation,2,THU→11K,5,82.47000014781952
+Spatial + degradation,2,THU→THU,1,57.58500010967255
+Spatial + degradation,2,THU→THU,3,72.19000000357629
+Spatial + degradation,2,THU→THU,5,76.39000015258789
+PalmFuse (spatial+amplitude),2,11K→11K,1,88.4799997150898
+PalmFuse (spatial+amplitude),2,11K→11K,3,95.70499924421313
+PalmFuse (spatial+amplitude),2,11K→11K,5,97.07499935626984
+PalmFuse (spatial+amplitude),2,11K→THU,1,55.42500006705523
+PalmFuse (spatial+amplitude),2,11K→THU,3,69.93499997556209
+PalmFuse (spatial+amplitude),2,11K→THU,5,74.50000009834767
+PalmFuse (spatial+amplitude),2,THU→11K,1,69.05500003099442
+PalmFuse (spatial+amplitude),2,THU→11K,3,82.39000015854836
+PalmFuse (spatial+amplitude),2,THU→11K,5,86.64999988675117
+PalmFuse (spatial+amplitude),2,THU→THU,1,56.825000202655794
+PalmFuse (spatial+amplitude),2,THU→THU,3,74.15999999642372
+PalmFuse (spatial+amplitude),2,THU→THU,5,78.97000011205674
+PalmFuse (spatial+amplitude+phase),2,11K→11K,1,89.16499965786933
+PalmFuse (spatial+amplitude+phase),2,11K→11K,3,95.94999923706057
+PalmFuse (spatial+amplitude+phase),2,11K→11K,5,97.28999941945077
+PalmFuse (spatial+amplitude+phase),2,11K→THU,1,55.24000014513732
+PalmFuse (spatial+amplitude+phase),2,11K→THU,3,70.38000008165837
+PalmFuse (spatial+amplitude+phase),2,11K→THU,5,74.74500004947186
+PalmFuse (spatial+amplitude+phase),2,THU→11K,1,66.68499994575977
+PalmFuse (spatial+amplitude+phase),2,THU→11K,3,79.77000022530557
+PalmFuse (spatial+amplitude+phase),2,THU→11K,5,83.7850000321865
+PalmFuse (spatial+amplitude+phase),2,THU→THU,1,57.73500012457371
+PalmFuse (spatial+amplitude+phase),2,THU→THU,3,75.24000005126
+PalmFuse (spatial+amplitude+phase),2,THU→THU,5,79.95000013113021
+Ensemble (spatial+spatial),2,11K→11K,1,87.18999990224839
+Ensemble (spatial+spatial),2,11K→11K,3,95.2999992609024
+Ensemble (spatial+spatial),2,11K→11K,5,97.1699993789196
+Ensemble (spatial+spatial),2,11K→THU,1,52.20500014275312
+Ensemble (spatial+spatial),2,11K→THU,3,65.44499996304512
+Ensemble (spatial+spatial),2,11K→THU,5,69.45999990999698
+Ensemble (spatial+spatial),2,THU→11K,1,66.27999993264675
+Ensemble (spatial+spatial),2,THU→11K,3,78.96500020623208
+Ensemble (spatial+spatial),2,THU→11K,5,83.31000004410744
+Ensemble (spatial+spatial),2,THU→THU,1,59.28000017404557
+Ensemble (spatial+spatial),2,THU→THU,3,74.5900001913309
+Ensemble (spatial+spatial),2,THU→THU,5,78.5500001013279
+Spatial + FACT-style amp-mix,2,11K→11K,1,87.80499975085259
+Spatial + FACT-style amp-mix,2,11K→11K,3,95.21499922275544
+Spatial + FACT-style amp-mix,2,11K→11K,5,96.97999938130378
+Spatial + FACT-style amp-mix,2,11K→THU,1,45.07500010728836
+Spatial + FACT-style amp-mix,2,11K→THU,3,55.57000012397766
+Spatial + FACT-style amp-mix,2,11K→THU,5,59.09500013738871
+Spatial + FACT-style amp-mix,2,THU→11K,1,60.8350000500679
+Spatial + FACT-style amp-mix,2,THU→11K,3,72.31500004827977
+Spatial + FACT-style amp-mix,2,THU→11K,5,76.10500007271767
+Spatial + FACT-style amp-mix,2,THU→THU,1,59.44500011503696
+Spatial + FACT-style amp-mix,2,THU→THU,3,74.77500007152558
+Spatial + FACT-style amp-mix,2,THU→THU,5,79.1550001502037
+PalmFuse (spatial+learnable Gabor),2,11K→11K,1,88.23499977588654
+PalmFuse (spatial+learnable Gabor),2,11K→11K,3,95.939999294281
+PalmFuse (spatial+learnable Gabor),2,11K→11K,5,97.3049993813038
+PalmFuse (spatial+learnable Gabor),2,11K→THU,1,54.27000018060208
+PalmFuse (spatial+learnable Gabor),2,11K→THU,3,68.44999999701977
+PalmFuse (spatial+learnable Gabor),2,11K→THU,5,73.13999999761582
+PalmFuse (spatial+learnable Gabor),2,THU→11K,1,69.35999990105628
+PalmFuse (spatial+learnable Gabor),2,THU→11K,3,83.26000009775161
+PalmFuse (spatial+learnable Gabor),2,THU→11K,5,87.29499983787537
+PalmFuse (spatial+learnable Gabor),2,THU→THU,1,58.04000022411346
+PalmFuse (spatial+learnable Gabor),2,THU→THU,3,74.69000003933907
+PalmFuse (spatial+learnable Gabor),2,THU→THU,5,79.28000017404557
+Spatial-only,3,11K→11K,1,87.52499974370002
+Spatial-only,3,11K→11K,3,95.73499925732612
+Spatial-only,3,11K→11K,5,97.5249994456768
+Spatial-only,3,11K→THU,1,42.30000010728836
+Spatial-only,3,11K→THU,3,51.33500018864871
+Spatial-only,3,11K→THU,5,53.85000012665987
+Spatial-only,3,THU→11K,1,60.89000002592802
+Spatial-only,3,THU→11K,3,72.28999995291232
+Spatial-only,3,THU→11K,5,75.55499996840955
+Spatial-only,3,THU→THU,1,55.67500016987324
+Spatial-only,3,THU→THU,3,70.54000000059605
+Spatial-only,3,THU→THU,5,73.9050000667572
+Spatial + degradation,3,11K→11K,1,85.30500008463859
+Spatial + degradation,3,11K→11K,3,94.549999243021
+Spatial + degradation,3,11K→11K,5,96.44499930739404
+Spatial + degradation,3,11K→THU,1,51.12500009387732
+Spatial + degradation,3,11K→THU,3,64.3099999204278
+Spatial + degradation,3,11K→THU,5,67.77999995052815
+Spatial + degradation,3,THU→11K,1,66.72999991774559
+Spatial + degradation,3,THU→11K,3,80.32500014901161
+Spatial + degradation,3,THU→11K,5,84.51000002622604
+Spatial + degradation,3,THU→THU,1,56.665000200271606
+Spatial + degradation,3,THU→THU,3,72.41500003337859
+Spatial + degradation,3,THU→THU,5,76.21000021100043
+PalmFuse (spatial+amplitude),3,11K→11K,1,89.58999955058098
+PalmFuse (spatial+amplitude),3,11K→11K,3,96.22499930262566
+PalmFuse (spatial+amplitude),3,11K→11K,5,97.3699994325638
+PalmFuse (spatial+amplitude),3,11K→THU,1,55.440000118315226
+PalmFuse (spatial+amplitude),3,11K→THU,3,69.50499993860721
+PalmFuse (spatial+amplitude),3,11K→THU,5,73.75000006854535
+PalmFuse (spatial+amplitude),3,THU→11K,1,68.85999997854233
+PalmFuse (spatial+amplitude),3,THU→11K,3,82.98500008583069
+PalmFuse (spatial+amplitude),3,THU→11K,5,87.27999987006187
+PalmFuse (spatial+amplitude),3,THU→THU,1,57.28000016212464
+PalmFuse (spatial+amplitude),3,THU→THU,3,73.66000006198882
+PalmFuse (spatial+amplitude),3,THU→THU,5,77.82000014781953
+PalmFuse (spatial+amplitude+phase),3,11K→11K,1,90.55999938249587
+PalmFuse (spatial+amplitude+phase),3,11K→11K,3,96.86499935388564
+PalmFuse (spatial+amplitude+phase),3,11K→11K,5,98.0799995481968
+PalmFuse (spatial+amplitude+phase),3,11K→THU,1,54.37500010579824
+PalmFuse (spatial+amplitude+phase),3,11K→THU,3,69.64000002443791
+PalmFuse (spatial+amplitude+phase),3,11K→THU,5,73.94000000953675
+PalmFuse (spatial+amplitude+phase),3,THU→11K,1,68.59999993443489
+PalmFuse (spatial+amplitude+phase),3,THU→11K,3,82.49000006914139
+PalmFuse (spatial+amplitude+phase),3,THU→11K,5,86.6499998986721
+PalmFuse (spatial+amplitude+phase),3,THU→THU,1,57.270000183582304
+PalmFuse (spatial+amplitude+phase),3,THU→THU,3,73.2299999833107
+PalmFuse (spatial+amplitude+phase),3,THU→THU,5,78.43500022292137
+Ensemble (spatial+spatial),3,11K→11K,1,87.76999967694282
+Ensemble (spatial+spatial),3,11K→11K,3,95.99999923110008
+Ensemble (spatial+spatial),3,11K→11K,5,97.4999994814396
+Ensemble (spatial+spatial),3,11K→THU,1,53.9550001591444
+Ensemble (spatial+spatial),3,11K→THU,3,67.73999997675418
+Ensemble (spatial+spatial),3,11K→THU,5,71.20500001609325
+Ensemble (spatial+spatial),3,THU→11K,1,67.17499993145466
+Ensemble (spatial+spatial),3,THU→11K,3,79.98500016331673
+Ensemble (spatial+spatial),3,THU→11K,5,84.14000002741814
+Ensemble (spatial+spatial),3,THU→THU,1,58.36500016748906
+Ensemble (spatial+spatial),3,THU→THU,3,73.5000000268221
+Ensemble (spatial+spatial),3,THU→THU,5,77.5250002503395
+Spatial + FACT-style amp-mix,3,11K→11K,1,87.07999982237816
+Spatial + FACT-style amp-mix,3,11K→11K,3,94.52499915361405
+Spatial + FACT-style amp-mix,3,11K→11K,5,96.48499929904938
+Spatial + FACT-style amp-mix,3,11K→THU,1,46.28000017888844
+Spatial + FACT-style amp-mix,3,11K→THU,3,58.24000011384487
+Spatial + FACT-style amp-mix,3,11K→THU,5,61.80500005781651
+Spatial + FACT-style amp-mix,3,THU→11K,1,62.03500002920628
+Spatial + FACT-style amp-mix,3,THU→11K,3,74.32500006258488
+Spatial + FACT-style amp-mix,3,THU→11K,5,77.79000014066696
+Spatial + FACT-style amp-mix,3,THU→THU,1,58.49000019729137
+Spatial + FACT-style amp-mix,3,THU→THU,3,73.86500006914139
+Spatial + FACT-style amp-mix,3,THU→THU,5,77.26000010967255
+PalmFuse (spatial+learnable Gabor),3,11K→11K,1,88.7949996650219
+PalmFuse (spatial+learnable Gabor),3,11K→11K,3,95.77999926209448
+PalmFuse (spatial+learnable Gabor),3,11K→11K,5,96.94999935626984
+PalmFuse (spatial+learnable Gabor),3,11K→THU,1,53.92500023245812
+PalmFuse (spatial+learnable Gabor),3,11K→THU,3,68.2749999910593
+PalmFuse (spatial+learnable Gabor),3,11K→THU,5,72.90000000298024
+PalmFuse (spatial+learnable Gabor),3,THU→11K,1,70.30999994874001
+PalmFuse (spatial+learnable Gabor),3,THU→11K,3,84.1450000345707
+PalmFuse (spatial+learnable Gabor),3,THU→11K,5,88.00499979257583
+PalmFuse (spatial+learnable Gabor),3,THU→THU,1,58.32500019073487
+PalmFuse (spatial+learnable Gabor),3,THU→THU,3,74.93500003814697
+PalmFuse (spatial+learnable Gabor),3,THU→THU,5,79.50000017285348
+Spatial-only,4,11K→11K,1,86.79499986767769
+Spatial-only,4,11K→11K,3,95.0849991798401
+Spatial-only,4,11K→11K,5,96.41499931812288
+Spatial-only,4,11K→THU,1,45.21500015817583
+Spatial-only,4,11K→THU,3,56.04500016272068
+Spatial-only,4,11K→THU,5,59.54500003457069
+Spatial-only,4,THU→11K,1,58.49500011056662
+Spatial-only,4,THU→11K,3,67.27000001072884
+Spatial-only,4,THU→11K,5,70.62999992966652
+Spatial-only,4,THU→THU,1,55.81500023305416
+Spatial-only,4,THU→THU,3,73.17000004649162
+Spatial-only,4,THU→THU,5,77.00000009536743
+Spatial + degradation,4,11K→11K,1,85.59500000476838
+Spatial + degradation,4,11K→11K,3,94.54499918818476
+Spatial + degradation,4,11K→11K,5,96.86499938964845
+Spatial + degradation,4,11K→THU,1,51.39000016376376
+Spatial + degradation,4,11K→THU,3,64.75500002801418
+Spatial + degradation,4,11K→THU,5,68.67499992251396
+Spatial + degradation,4,THU→11K,1,65.71499991714954
+Spatial + degradation,4,THU→11K,3,78.89000022113322
+Spatial + degradation,4,THU→11K,5,82.56000019311905
+Spatial + degradation,4,THU→THU,1,58.405000117421146
+Spatial + degradation,4,THU→THU,3,72.66499997973442
+Spatial + degradation,4,THU→THU,5,76.14000006020069
+PalmFuse (spatial+amplitude),4,11K→11K,1,88.05499968528747
+PalmFuse (spatial+amplitude),4,11K→11K,3,95.81999928355216
+PalmFuse (spatial+amplitude),4,11K→11K,5,96.99499936699868
+PalmFuse (spatial+amplitude),4,11K→THU,1,54.830000212788576
+PalmFuse (spatial+amplitude),4,11K→THU,3,69.76999997496604
+PalmFuse (spatial+amplitude),4,11K→THU,5,74.14500007331371
+PalmFuse (spatial+amplitude),4,THU→11K,1,67.76499992907047
+PalmFuse (spatial+amplitude),4,THU→11K,3,81.40000016689301
+PalmFuse (spatial+amplitude),4,THU→11K,5,85.44500002264977
+PalmFuse (spatial+amplitude),4,THU→THU,1,58.33500009179116
+PalmFuse (spatial+amplitude),4,THU→THU,3,75.73000011444093
+PalmFuse (spatial+amplitude),4,THU→THU,5,80.75000015497208
+Ensemble (spatial+spatial),4,11K→11K,1,87.70499989390373
+Ensemble (spatial+spatial),4,11K→11K,3,95.52499917745592
+Ensemble (spatial+spatial),4,11K→11K,5,97.04999939799308
+Ensemble (spatial+spatial),4,11K→THU,1,53.00000014305115
+Ensemble (spatial+spatial),4,11K→THU,3,66.10000001192094
+Ensemble (spatial+spatial),4,11K→THU,5,70.37999993264675
+Ensemble (spatial+spatial),4,THU→11K,1,65.25999999344349
+Ensemble (spatial+spatial),4,THU→11K,3,78.03500016331672
+Ensemble (spatial+spatial),4,THU→11K,5,82.39500011205674
+Ensemble (spatial+spatial),4,THU→THU,1,57.1950002014637
+Ensemble (spatial+spatial),4,THU→THU,3,72.13499994277954
+Ensemble (spatial+spatial),4,THU→THU,5,76.32500017285348
+PalmFuse (spatial+learnable Gabor),4,11K→11K,1,87.12499992251395
+PalmFuse (spatial+learnable Gabor),4,11K→11K,3,95.12999923825264
+PalmFuse (spatial+learnable Gabor),4,11K→11K,5,96.15999927520753
+PalmFuse (spatial+learnable Gabor),4,11K→THU,1,54.77500021606684
+PalmFuse (spatial+learnable Gabor),4,11K→THU,3,68.93999997973442
+PalmFuse (spatial+learnable Gabor),4,11K→THU,5,73.00999986529351
+PalmFuse (spatial+learnable Gabor),4,THU→11K,1,69.06499985158443
+PalmFuse (spatial+learnable Gabor),4,THU→11K,3,82.63000007271766
+PalmFuse (spatial+learnable Gabor),4,THU→11K,5,86.70999991893768
+PalmFuse (spatial+learnable Gabor),4,THU→THU,1,58.13500013947487
+PalmFuse (spatial+learnable Gabor),4,THU→THU,3,75.60000009834766
+PalmFuse (spatial+learnable Gabor),4,THU→THU,5,79.85500018000603
+Spatial-only,5,11K→11K,1,87.93999971747398
+Spatial-only,5,11K→11K,3,95.65999921560288
+Spatial-only,5,11K→11K,5,96.86999935507774
+Spatial-only,5,11K→THU,1,44.33000014573336
+Spatial-only,5,11K→THU,3,54.16000011861324
+Spatial-only,5,11K→THU,5,56.46000017821788
+Spatial-only,5,THU→11K,1,58.78500006496906
+Spatial-only,5,THU→11K,3,69.27000001668931
+Spatial-only,5,THU→11K,5,72.77999997735024
+Spatial-only,5,THU→THU,1,55.6500002861023
+Spatial-only,5,THU→THU,3,70.6099999308586
+Spatial-only,5,THU→THU,5,74.44000017344952
+Spatial + degradation,5,11K→11K,1,85.48500002622605
+Spatial + degradation,5,11K→11K,3,93.98499917984009
+Spatial + degradation,5,11K→11K,5,96.04499926567077
+Spatial + degradation,5,11K→THU,1,50.760000232607126
+Spatial + degradation,5,11K→THU,3,63.44500006735325
+Spatial + degradation,5,11K→THU,5,67.97499994933605
+Spatial + degradation,5,THU→11K,1,66.85499993562698
+Spatial + degradation,5,THU→11K,3,79.85000010728837
+Spatial + degradation,5,THU→11K,5,84.03499994874001
+Spatial + degradation,5,THU→THU,1,56.62500011622906
+Spatial + degradation,5,THU→THU,3,72.08000002503395
+Spatial + degradation,5,THU→THU,5,75.33500018119813
+PalmFuse (spatial+amplitude),5,11K→11K,1,89.05499968528747
+PalmFuse (spatial+amplitude),5,11K→11K,3,96.03499930500983
+PalmFuse (spatial+amplitude),5,11K→11K,5,97.18999940156937
+PalmFuse (spatial+amplitude),5,11K→THU,1,55.25500011146068
+PalmFuse (spatial+amplitude),5,11K→THU,3,70.08499997854233
+PalmFuse (spatial+amplitude),5,11K→THU,5,74.6150001168251
+PalmFuse (spatial+amplitude),5,THU→11K,1,68.50999998152257
+PalmFuse (spatial+amplitude),5,THU→11K,3,82.26500018239021
+PalmFuse (spatial+amplitude),5,THU→11K,5,86.69999986886978
+PalmFuse (spatial+amplitude),5,THU→THU,1,58.34500012993813
+PalmFuse (spatial+amplitude),5,THU→THU,3,75.09000012874604
+PalmFuse (spatial+amplitude),5,THU→THU,5,78.59000016450882
+Ensemble (spatial+spatial),5,11K→11K,1,86.53499987721443
+Ensemble (spatial+spatial),5,11K→11K,3,95.27499923706054
+Ensemble (spatial+spatial),5,11K→11K,5,97.05999935269357
+Ensemble (spatial+spatial),5,11K→THU,1,53.310000146925454
+Ensemble (spatial+spatial),5,11K→THU,3,66.35499999523164
+Ensemble (spatial+spatial),5,11K→THU,5,70.51999997794628
+Ensemble (spatial+spatial),5,THU→11K,1,66.72999990284443
+Ensemble (spatial+spatial),5,THU→11K,3,79.68000022768975
+Ensemble (spatial+spatial),5,THU→11K,5,83.97000013589859
+Ensemble (spatial+spatial),5,THU→THU,1,58.79500012397766
+Ensemble (spatial+spatial),5,THU→THU,3,73.64000001549721
+Ensemble (spatial+spatial),5,THU→THU,5,77.76500014066696
+PalmFuse (spatial+learnable Gabor),5,11K→11K,1,87.13499987721444
+PalmFuse (spatial+learnable Gabor),5,11K→11K,3,95.47499923110007
+PalmFuse (spatial+learnable Gabor),5,11K→11K,5,96.97999935150146
+PalmFuse (spatial+learnable Gabor),5,11K→THU,1,53.49500012025237
+PalmFuse (spatial+learnable Gabor),5,11K→THU,3,68.8899999320507
+PalmFuse (spatial+learnable Gabor),5,11K→THU,5,73.4000000178814
+PalmFuse (spatial+learnable Gabor),5,THU→11K,1,68.88999982774257
+PalmFuse (spatial+learnable Gabor),5,THU→11K,3,82.03500013947487
+PalmFuse (spatial+learnable Gabor),5,THU→11K,5,86.29999995231628
+PalmFuse (spatial+learnable Gabor),5,THU→THU,1,58.29000006616115
+PalmFuse (spatial+learnable Gabor),5,THU→THU,3,75.92000008821488
+PalmFuse (spatial+learnable Gabor),5,THU→THU,5,80.13500024676323

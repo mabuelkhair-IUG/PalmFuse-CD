@@ -1,0 +1,61 @@
+A,B,setting,metric,diff,ci95,p,n
+Ours (final),CCNet,11K→11K,shot5,5.53,"[5.00, 6.06]",0.0,5
+Ours (final),CCNet,11K→11K,Rank1,2.47,"[1.89, 3.05]",0.0003,5
+Ours (final),CCNet,11K→11K,EER,-7.42,"[-10.05, -4.79]",0.0014,5
+Ours (final),CCNet,THU→THU,shot5,19.54,"[16.24, 22.84]",0.0001,5
+Ours (final),CCNet,THU→THU,Rank1,18.83,"[13.73, 23.93]",0.0005,5
+Ours (final),CCNet,THU→THU,EER,-10.8,"[-12.89, -8.71]",0.0001,5
+Ours (final),CCNet,11K→THU,shot5,18.51,"[18.01, 19.01]",0.0,5
+Ours (final),CCNet,11K→THU,Rank1,12.22,"[10.65, 13.79]",0.0,5
+Ours (final),CCNet,11K→THU,EER,-9.7,"[-10.33, -9.07]",0.0,5
+Ours (final),CCNet,THU→11K,shot5,6.86,"[4.24, 9.48]",0.0019,5
+Ours (final),CCNet,THU→11K,Rank1,5.38,"[3.57, 7.19]",0.0012,5
+Ours (final),CCNet,THU→11K,EER,-4.02,"[-5.49, -2.56]",0.0016,5
+Ours (final),CompNet,11K→11K,shot5,5.91,"[5.42, 6.39]",0.0,5
+Ours (final),CompNet,11K→11K,Rank1,3.29,"[2.67, 3.92]",0.0001,5
+Ours (final),CompNet,11K→11K,EER,-6.56,"[-8.03, -5.08]",0.0002,5
+Ours (final),CompNet,THU→THU,shot5,19.71,"[17.15, 22.27]",0.0,5
+Ours (final),CompNet,THU→THU,Rank1,17.0,"[13.68, 20.32]",0.0001,5
+Ours (final),CompNet,THU→THU,EER,-14.14,"[-15.52, -12.75]",0.0,5
+Ours (final),CompNet,11K→THU,shot5,19.15,"[18.22, 20.07]",0.0,5
+Ours (final),CompNet,11K→THU,Rank1,10.93,"[9.54, 12.32]",0.0,5
+Ours (final),CompNet,11K→THU,EER,-12.89,"[-13.99, -11.78]",0.0,5
+Ours (final),CompNet,THU→11K,shot5,5.73,"[4.22, 7.25]",0.0005,5
+Ours (final),CompNet,THU→11K,Rank1,2.91,"[1.61, 4.21]",0.0034,5
+Ours (final),CompNet,THU→11K,EER,-6.05,"[-7.22, -4.88]",0.0001,5
+Ours (final),Spatial + generic,11K→11K,shot5,0.68,"[-0.08, 1.44]",0.0675,5
+Ours (final),Spatial + generic,11K→11K,Rank1,-0.1,"[-0.91, 0.72]",0.7572,5
+Ours (final),Spatial + generic,11K→11K,EER,-2.4,"[-4.40, -0.39]",0.0295,5
+Ours (final),Spatial + generic,THU→THU,shot5,2.25,"[0.52, 3.98]",0.0227,5
+Ours (final),Spatial + generic,THU→THU,Rank1,1.0,"[-3.23, 5.23]",0.5473,5
+Ours (final),Spatial + generic,THU→THU,EER,-1.6,"[-3.17, -0.02]",0.0479,5
+Ours (final),Spatial + generic,11K→THU,shot5,4.14,"[3.58, 4.70]",0.0,5
+Ours (final),Spatial + generic,11K→THU,Rank1,1.74,"[0.92, 2.55]",0.0041,5
+Ours (final),Spatial + generic,11K→THU,EER,0.2,"[-1.03, 1.43]",0.6738,5
+Ours (final),Spatial + generic,THU→11K,shot5,4.93,"[2.72, 7.15]",0.0035,5
+Ours (final),Spatial + generic,THU→11K,Rank1,2.99,"[1.42, 4.57]",0.0062,5
+Ours (final),Spatial + generic,THU→11K,EER,-2.13,"[-3.79, -0.48]",0.023,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),11K→11K,shot5,0.12,"[-0.03, 0.28]",0.0933,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),11K→11K,Rank1,0.0,"[-0.82, 0.82]",1.0,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),11K→11K,EER,0.84,"[-1.91, 3.60]",0.4428,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),THU→THU,shot5,2.02,"[-0.37, 4.41]",0.0792,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),THU→THU,Rank1,-1.17,"[-5.21, 2.88]",0.4684,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),THU→THU,EER,-0.23,"[-1.40, 0.94]",0.6178,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),11K→THU,shot5,3.08,"[2.27, 3.88]",0.0004,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),11K→THU,Rank1,2.19,"[1.32, 3.05]",0.0022,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),11K→THU,EER,-0.24,"[-1.06, 0.57]",0.4566,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),THU→11K,shot5,2.72,"[2.14, 3.30]",0.0002,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),THU→11K,Rank1,1.75,"[1.33, 2.18]",0.0003,5
+PalmFuse S+A (scratch),Ensemble (Spatial+Spatial),THU→11K,EER,-1.37,"[-1.96, -0.78]",0.003,5
+PalmFuse S+A (scratch),Spatial-only,11K→11K,shot5,0.4,"[-0.00, 0.80]",0.0503,5
+PalmFuse S+A (scratch),Spatial-only,11K→11K,Rank1,-0.48,"[-1.74, 0.77]",0.3453,5
+PalmFuse S+A (scratch),Spatial-only,11K→11K,EER,-1.94,"[-3.59, -0.28]",0.0314,5
+PalmFuse S+A (scratch),Spatial-only,THU→THU,shot5,2.06,"[0.28, 3.84]",0.0324,5
+PalmFuse S+A (scratch),Spatial-only,THU→THU,Rank1,-0.5,"[-3.74, 2.74]",0.6903,5
+PalmFuse S+A (scratch),Spatial-only,THU→THU,EER,-0.07,"[-2.44, 2.30]",0.9385,5
+PalmFuse S+A (scratch),Spatial-only,11K→THU,shot5,4.65,"[3.94, 5.36]",0.0001,5
+PalmFuse S+A (scratch),Spatial-only,11K→THU,Rank1,4.92,"[4.51, 5.33]",0.0,5
+PalmFuse S+A (scratch),Spatial-only,11K→THU,EER,0.55,"[-0.27, 1.36]",0.1372,5
+PalmFuse S+A (scratch),Spatial-only,THU→11K,shot5,5.81,"[4.86, 6.77]",0.0001,5
+PalmFuse S+A (scratch),Spatial-only,THU→11K,Rank1,4.35,"[3.57, 5.13]",0.0001,5
+PalmFuse S+A (scratch),Spatial-only,THU→11K,EER,-2.42,"[-2.81, -2.03]",0.0001,5

@@ -1,0 +1,49 @@
+method,seed,setting,variant,EER,Rank1
+Spatial + degradation,1,11K→THU,none+nocenter,26.64804511752391,62.70096302032471
+Spatial + degradation,1,11K→THU,none+target,25.431261386379266,65.1125431060791
+Spatial + degradation,1,11K→THU,adabn+nocenter,26.0728545321691,68.16720366477966
+Spatial + degradation,1,11K→THU,adabn+target,26.026300659312223,68.16720366477966
+Spatial + degradation,1,THU→11K,none+nocenter,19.315873991049205,91.06029272079468
+Spatial + degradation,1,THU→11K,none+target,18.886016599554512,91.06029272079468
+Spatial + degradation,1,THU→11K,adabn+nocenter,17.673264288090117,92.47401356697083
+Spatial + degradation,1,THU→11K,adabn+target,17.52798601386422,92.3908531665802
+PalmFuse (spatial+amplitude),1,11K→THU,none+nocenter,27.182601698679694,72.50803709030151
+PalmFuse (spatial+amplitude),1,11K→THU,none+target,25.30909626850849,72.9903519153595
+PalmFuse (spatial+amplitude),1,11K→THU,adabn+nocenter,25.92439464751497,71.22186422348022
+PalmFuse (spatial+amplitude),1,11K→THU,adabn+target,25.831418454438055,71.70417904853821
+PalmFuse (spatial+amplitude),1,THU→11K,none+nocenter,18.373855724137687,93.22245121002197
+PalmFuse (spatial+amplitude),1,THU→11K,none+target,17.60639522397088,93.47193241119385
+PalmFuse (spatial+amplitude),1,THU→11K,adabn+nocenter,16.709427593030924,94.05405521392822
+PalmFuse (spatial+amplitude),1,THU→11K,adabn+target,16.608885781515205,94.17879581451416
+Spatial + degradation,2,11K→THU,none+nocenter,26.52851105238996,63.18327784538269
+Spatial + degradation,2,11K→THU,none+target,24.621343907772303,64.46945071220398
+Spatial + degradation,2,11K→THU,adabn+nocenter,25.373130881480378,66.39871597290039
+Spatial + degradation,2,11K→THU,adabn+target,25.510687657861553,66.55948758125305
+Spatial + degradation,2,THU→11K,none+nocenter,19.091844612285144,90.31184911727905
+Spatial + degradation,2,THU→11K,none+target,18.473565900549747,90.27026891708374
+Spatial + degradation,2,THU→11K,adabn+nocenter,17.889172465181762,91.7255699634552
+Spatial + degradation,2,THU→11K,adabn+target,17.67883107250293,91.76715016365051
+PalmFuse (spatial+amplitude),2,11K→THU,none+nocenter,25.917422357762394,72.18649387359619
+PalmFuse (spatial+amplitude),2,11K→THU,none+target,24.449730759034143,73.47266674041748
+PalmFuse (spatial+amplitude),2,11K→THU,adabn+nocenter,24.2874578475117,72.66880869865417
+PalmFuse (spatial+amplitude),2,11K→THU,adabn+target,24.323882167331814,72.02572226524353
+PalmFuse (spatial+amplitude),2,THU→11K,none+nocenter,18.17265197603573,93.05613040924072
+PalmFuse (spatial+amplitude),2,THU→11K,none+target,17.495958055894967,93.13929080963135
+PalmFuse (spatial+amplitude),2,THU→11K,adabn+nocenter,16.732207021742816,94.13721561431885
+PalmFuse (spatial+amplitude),2,THU→11K,adabn+target,16.27757427728747,94.22037601470947
+Spatial + degradation,3,11K→THU,none+nocenter,27.22165707123664,63.02250623703003
+Spatial + degradation,3,11K→THU,none+target,25.47005365366253,65.43408632278442
+Spatial + degradation,3,11K→THU,adabn+nocenter,24.32822340434757,67.2025740146637
+Spatial + degradation,3,11K→THU,adabn+target,24.239325343012727,66.55948758125305
+Spatial + degradation,3,THU→11K,none+nocenter,18.474452977993643,91.85031056404114
+Spatial + degradation,3,THU→11K,none+target,17.63713876772449,92.18295216560364
+Spatial + degradation,3,THU→11K,adabn+nocenter,16.672950937843762,92.88981556892395
+Spatial + degradation,3,THU→11K,adabn+target,16.68666664509911,92.88981556892395
+PalmFuse (spatial+amplitude),3,11K→THU,none+nocenter,26.408976987256004,70.9003210067749
+PalmFuse (spatial+amplitude),3,11K→THU,none+target,25.94911078265623,71.70417904853821
+PalmFuse (spatial+amplitude),3,11K→THU,adabn+nocenter,24.815305244188586,73.31189513206482
+PalmFuse (spatial+amplitude),3,11K→THU,adabn+target,24.838311195050913,72.82958030700684
+PalmFuse (spatial+amplitude),3,THU→11K,none+nocenter,18.227514805057123,92.80665516853333
+PalmFuse (spatial+amplitude),3,THU→11K,none+target,17.038918740420673,93.01455020904541
+PalmFuse (spatial+amplitude),3,THU→11K,adabn+nocenter,16.681913015009865,93.80457401275635
+PalmFuse (spatial+amplitude),3,THU→11K,adabn+target,16.424848475762126,94.01247501373291
