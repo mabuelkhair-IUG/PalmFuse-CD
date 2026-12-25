@@ -1,0 +1,11 @@
+# data, ROIs and checkpoints are not distributed
+data/
+roi*/
+*.png
+*.jpg
+*.zip
+*.7z
+*.pt
+*.done
+__pycache__/
+.ipynb_checkpoints/
